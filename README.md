@@ -423,10 +423,10 @@ CONTACT
 
 
 ## OUTPUT:
-sandy/myapp/static/Screenshot (47).png
-sandy/myapp/static/Screenshot (48).png
-sandy/myapp/static/Screenshot (49).png
-sandy/myapp/static/Screenshot (50).png
+![alt text](<sandy/myapp/static/Screenshot (47).png>)
+![alt text](<sandy/myapp/static/Screenshot (48).png>)
+![alt text](<sandy/myapp/static/Screenshot (49).png>)
+![alt text](<sandy/myapp/static/Screenshot (50).png>)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
