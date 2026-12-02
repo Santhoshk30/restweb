@@ -423,10 +423,10 @@ CONTACT
 
 
 ## OUTPUT:
-![alt text](<Screenshot (47).png>)
-![alt text](<Screenshot (48)-1.png>)
-![alt text](<Screenshot (49).png>)
-![alt text](<Screenshot (50).png>)
+![alt text](images/output1.png)
+![alt text](images/output2.png) 
+![alt text](images/output3.png) 
+![alt text](images/output4.png)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
