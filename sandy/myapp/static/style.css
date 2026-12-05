@@ -1,0 +1,68 @@
+body
+{
+    background-image: url("Pandian.jpeg");
+    background-size: 100% 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}  
+.navbar {
+    background-color: beige;
+    text-align: right;
+    padding: 15px;
+}
+.navbar a {
+    color: brown;
+    margin: 15px;
+}
+
+.heading
+{
+    text-align: left;
+    background-color: saddlebrown;
+    padding:10px;
+    margin-right:65%;
+    width: 20%;
+    
+}
+h1
+{
+    text-align: left;
+    color: ivory;;
+    font-size: 40px;
+    font-family: 'georgia, serif' ;
+}
+h2
+{
+    text-align: left;
+    color: peachpuff;
+    font-size: 30px;
+    font-family: 'Trebuchet MS', serif ;
+}
+
+.gallery
+{
+    text-align: center;
+}
+.interior{
+    background-color: beige;
+    width: 300px;
+    padding: 15px;
+    margin: 20px;
+}
+.interior img{
+    width: 300px;
+    height: 200px;
+}
+
+body
+{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.footer {
+    background-color: grey;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
